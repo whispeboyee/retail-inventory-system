@@ -1,0 +1,35 @@
+# 本地配置和店长初始化副本
+.env
+.env.*
+!.env.example
+*.local.sql
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+/frontend/商店进销存管理系统_预览.html
+
+# 本机日志、验收、数据库文件及备份
+*.log
+.server-logs/
+.verification/
+*.sql.bak
+*.dump
+*.ibd
+mysql-data/
+backups/
+
+# IDE 和系统文件
+.idea/
+.vscode/
+.agents/
+.DS_Store
+Thumbs.db
+*.lnk
