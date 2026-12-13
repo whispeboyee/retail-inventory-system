@@ -1,0 +1,22 @@
+{
+  "name": "retail-inventory-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --configLoader native",
+    "dev:demo": "vite --host 127.0.0.1 --configLoader native --mode demo",
+    "build": "vite build --configLoader native",
+    "build:preview": "vite build --configLoader native --mode preview && node scripts/build-preview.mjs"
+  },
+  "dependencies": {
+    "@ant-design/icons-vue": "7.0.1",
+    "ant-design-vue": "4.2.6",
+    "vue": "3.5.26",
+    "vue-router": "4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.3",
+    "vite": "7.3.0"
+  }
+}
